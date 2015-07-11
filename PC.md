@@ -27,7 +27,7 @@ Contains reference to the `<iframe>` element that contains the currently running
 
 Contains a list of `App` objects of all installed apps on the device.
 
-## (PC.interface)[PC.interface]
+## [PC.interface](PC.interface)
 
 **The following has not been fully implemented. Use with caution**
 
