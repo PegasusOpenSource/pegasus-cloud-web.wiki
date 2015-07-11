@@ -33,6 +33,4 @@ Contains a list of `App` objects of all installed apps on the device.
 
 `Object {}`
 
-**The following has not been fully implemented. Use with caution**
-
 Contains references to the various UI elements of the page.
