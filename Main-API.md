@@ -1,6 +1,6 @@
 # Pegasus Cloud Main API 
 
-## [window.PC: Global PC object](api/PC)
+## [window.PC: Global PC object](PC)
 
 `Object {}`
 
